@@ -49,7 +49,6 @@ Complete specification and reference implementation.
 - **RFC Document**: Request for Comments (active through January 31, 2026)
 - **Test Vectors**: Reproducible test cases for validation
 - **Reference Implementation**: Self-contained HTML/JavaScript tool
-- **Bounty Program**: Active security bounty program
 
 ### [schiavinato-sharing-js](https://github.com/GRIFORTIS/schiavinato-sharing-js)
 
@@ -118,7 +117,6 @@ GRIFORTIS operates as a sustainable business built on open-source foundations. W
 
 1. **Analyze the Whitepaper**: [WHITEPAPER.md](https://github.com/GRIFORTIS/schiavinato-sharing-spec/blob/main/WHITEPAPER.md)
 2. **Provide Feedback**: [RFC Document](https://github.com/GRIFORTIS/schiavinato-sharing-spec/blob/main/RFC.md)
-3. **Bounty Program**: [Active through January 31, 2026](https://github.com/GRIFORTIS/schiavinato-sharing-spec/blob/main/BOUNTY_PROGRAM.md)
 
 ---
 
@@ -140,18 +138,11 @@ See our [Security Policy](https://github.com/GRIFORTIS/schiavinato-sharing-spec/
 
 ---
 
-## RFC Period & Bounty Program
+## RFC Period
 
 **Request for Comments Period**: Through January 31, 2026
 
-We are actively seeking community review and feedback. The bounty program offers rewards up to $10,000 for:
-
-- Critical vulnerability discovery ($5,000)
-- Formal verification ($2,000)
-- Security improvements ($250-$1,000)
-- Additional language implementations
-
-See [BOUNTY_PROGRAM.md](https://github.com/GRIFORTIS/schiavinato-sharing-spec/blob/main/BOUNTY_PROGRAM.md) for full details.
+We are actively seeking community review and feedback on the specification.
 
 ---
 
@@ -160,7 +151,6 @@ See [BOUNTY_PROGRAM.md](https://github.com/GRIFORTIS/schiavinato-sharing-spec/bl
 - **Discussions**: [GitHub Discussions](https://github.com/GRIFORTIS/schiavinato-sharing-spec/discussions)
 - **Issues**: Report bugs and request features via GitHub Issues in each repository
 - **Security**: security@grifortis.com
-- **Bounty**: bounty@grifortis.com
 
 ---
 
