@@ -1,42 +1,22 @@
 # GRIFORTIS
 
-**Open-Source Tools for Secure Digital Inheritance & Self-Sovereignty**
+Open-source research and reference tools for long-horizon, human-verifiable cryptocurrency backup and recovery.
 
----
+> ## ⚠️ WARNING: EXPERIMENTAL SOFTWARE ⚠️
+> 
+>DO NOT USE IT FOR REAL FUNDS!
+>
+> Schiavinato Sharing specification and implementations have NOT been audited. Use for testing, learning, and experimentation only. See [SECURITY](https://github.com/GRIFORTIS/.github/blob/main/SECURITY.md) for details.
+>
+>We invite **cryptographers** and **developers** to review the spec and software. See [CONTRIBUTING](https://github.com/GRIFORTIS/.github/blob/main/CONTRIBUTING.md) to know more.
 
-## 🎯 What We Build
+## Start here
+- **Canonical specification (and review entry point)**: [schiavinato-sharing](https://github.com/GRIFORTIS/schiavinato-sharing)
+- **Whitepaper**: [PDF (latest)](https://github.com/GRIFORTIS/schiavinato-sharing/releases/latest/download/WHITEPAPER.pdf) | [Releases](https://github.com/GRIFORTIS/schiavinato-sharing/releases) | [LaTeX](https://github.com/GRIFORTIS/schiavinato-sharing/blob/main/whitepaper/WHITEPAPER.tex)
+- **Implementations**:
+  - HTML (single-file, air-gapped): [schiavinato-sharing-html](https://github.com/GRIFORTIS/schiavinato-sharing-html)
+  - JavaScript/TypeScript: [schiavinato-sharing-js](https://github.com/GRIFORTIS/schiavinato-sharing-js)
+  - Python: [schiavinato-sharing-py](https://github.com/GRIFORTIS/schiavinato-sharing-py)
+- **Security contact**: `security@grifortis.com`
 
-We create **simple, secure, and transparent tools** for protecting digital assets across generations. Our focus is on **human-friendly** solutions that work even in crisis scenarios.
-
-### 🔐 Schiavinato Sharing
-
-A secret-sharing scheme for BIP39 mnemonics that can be performed **by hand** with pencil and paper.
-
-- **[Specification](https://github.com/GRIFORTIS/schiavinato-sharing-spec)** – Whitepaper, test vectors, and reference implementation
-- **[JavaScript Library](https://github.com/GRIFORTIS/schiavinato-sharing-js)** – `npm install @grifortis/schiavinato-sharing`
-- **[Python Library](https://github.com/GRIFORTIS/schiavinato-sharing-py)** – Coming soon
-
----
-
-## ⚠️ Status: EXPERIMENTAL
-
-All projects are **pre-release research software**. Do not use for real funds until professionally audited (v1.0).
-
----
-
-## 🤝 Get Involved
-
-- 🐛 **Report bugs** in project repositories
-- 💡 **Suggest features** via GitHub issues
-- 💻 **Contribute code** following our CONTRIBUTING guides
-- 🔬 **Analyze security** and report vulnerabilities
-- ⭐ **Star projects** to show support
-
----
-
-## 📚 Learn More
-
-Visit our [main repository](https://github.com/GRIFORTIS/grifortis) for full documentation, roadmap, and philosophy.
-
-**Made with ❤️ for the open-source community**
 
