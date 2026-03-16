@@ -45,7 +45,7 @@ jobs:
           ROOT = Path(".").resolve()
 
           MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
-          HTML_ATTR_RE = re.compile(r'\b(?:href|src)=["\'']([^"\']+)["\'']')
+          HTML_ATTR_RE = re.compile(r'\b(?:href|src)=["\x27]([^"\x27]+)["\x27]')
 
           def is_external(target: str) -> bool:
               t = target.strip()
