@@ -2,29 +2,39 @@
 
 Open-source research and reference tools for long-horizon, human-verifiable cryptocurrency backup and recovery.
 
-> ## ⚠️ WARNING: EXPERIMENTAL SOFTWARE ⚠️
-> 
->DO NOT USE IT FOR REAL FUNDS!
->
-> DuraShare specification and implementations have NOT been audited. Use for testing, learning, and experimentation only. See [SECURITY](https://github.com/GRIFORTIS/.github/blob/main/SECURITY.md) for details.
->
->We invite **cryptographers** and **developers** to review the spec and software. See [CONTRIBUTING](https://github.com/GRIFORTIS/.github/blob/main/CONTRIBUTING.md) to know more.
+[![Security: Unaudited](https://img.shields.io/badge/Security-Unaudited-orange)](https://github.com/GRIFORTIS/.github/blob/main/SECURITY.md)
 
-## Projects
-- **DuraShare (canonical specification)** *(formerly Schiavinato Sharing)*: [durashare](https://github.com/GRIFORTIS/durashare)  
+
+## DuraShare
+
+DuraShare **modifies existing, well-established cryptographic techniques** so threshold backup and recovery remain human-friendly — including fully manual execution when needed. Reference implementations are thoroughly tested, published in good faith **as is**, and have **not** been independently audited.
+
+- **DuraShare (canonical specification)**: [durashare](https://github.com/GRIFORTIS/durashare)  
   Specs, whitepaper, proposals, and test vectors live here.  
-  Start for review: [docs/review](https://github.com/GRIFORTIS/durashare/blob/main/docs/review.md)
+  Standing review guide: [docs/review](https://github.com/GRIFORTIS/durashare/blob/main/docs/review.md)
 - **HTML (single-file, air-gapped)**: [durashare-html](https://github.com/GRIFORTIS/durashare-html)
 - **JavaScript/TypeScript**: [durashare-js](https://github.com/GRIFORTIS/durashare-js)
 - **Python**: [durashare-py](https://github.com/GRIFORTIS/durashare-py)
-
-## Start here
 - **Whitepaper**: [PDF (latest)](https://github.com/GRIFORTIS/durashare/releases/latest/download/WHITEPAPER.pdf) | [Releases (versioned PDF)](https://github.com/GRIFORTIS/durashare/releases) | [LaTeX](https://github.com/GRIFORTIS/durashare/blob/main/whitepaper/WHITEPAPER.tex)
 - **Test vectors**: [TEST_VECTORS](https://github.com/GRIFORTIS/durashare/blob/main/test_vectors/README.md)
+
+## People
+
+**Renato Schiavinato Lopez** — Founder & Protocol Author  
+Creator of DuraShare. Focus: human-executable cryptography for self-custody and long-horizon recovery.  
+[LinkedIn](https://www.linkedin.com/in/renato-agile-coach/) · [GitHub](https://github.com/renatoslopes)
+
+**Jeroen van de Graaf** — Chief Scientist; Advisory Board  
+Professor, DCC–UFMG. Cryptographer (ZK, MPC, privacy, applied protocols); MSc Mathematics (Amsterdam), PhD (Université de Montréal).  
+[Google Scholar](https://scholar.google.com/citations?user=-w8olWwAAAAJ) · [UFMG / T-REX](https://trex.dcc.ufmg.br/en/author/jeroen-van-de-graaf/)
 
 ## Community and contact
 - **Discussions (canonical repo)**: [durashare/discussions](https://github.com/GRIFORTIS/durashare/discussions)
 - **Security contact**: `security@grifortis.com`
+
+## Disclaimer
+
+Software has been thoroughly tested and is not known to contain errors. It is made available in good faith, as is, so use at your own risk. The author does not assume any responsibility for any damage, financial or other, that may result from using this software. Implementations have not been independently audited. **Do not use with real funds.** See [SECURITY](https://github.com/GRIFORTIS/.github/blob/main/SECURITY.md).
 
 ## License
 - This repository: [MIT License](LICENSE)
