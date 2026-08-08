@@ -4,29 +4,26 @@ Open-source research and reference tools for long-horizon, human-verifiable cryp
 
 [![Security: Unaudited](https://img.shields.io/badge/Security-Unaudited-orange)](https://github.com/GRIFORTIS/.github/blob/main/SECURITY.md)
 
-
 ## DuraShare
 
 DuraShare **modifies existing, well-established cryptographic techniques** so threshold backup and recovery remain human-friendly — including fully manual execution when needed. Reference implementations are thoroughly tested, published in good faith **as is**, and have **not** been independently audited.
 
-- **DuraShare (canonical specification)**: [durashare](https://github.com/GRIFORTIS/durashare)  
-  Specs, whitepaper, proposals, and test vectors live here.  
-  Standing review guide: [docs/review](https://github.com/GRIFORTIS/durashare/blob/main/docs/review.md)
-- **HTML (single-file, air-gapped)**: [durashare-html](https://github.com/GRIFORTIS/durashare-html)
-- **JavaScript/TypeScript**: [durashare-js](https://github.com/GRIFORTIS/durashare-js)
-- **Python**: [durashare-py](https://github.com/GRIFORTIS/durashare-py)
-- **Whitepaper**: [PDF (latest)](https://github.com/GRIFORTIS/durashare/releases/latest/download/WHITEPAPER.pdf) | [Releases (versioned PDF)](https://github.com/GRIFORTIS/durashare/releases) | [LaTeX](https://github.com/GRIFORTIS/durashare/blob/main/whitepaper/WHITEPAPER.tex)
-- **Test vectors**: [TEST_VECTORS](https://github.com/GRIFORTIS/durashare/blob/main/test_vectors/README.md)
+- **Canonical specification**: [durashare](https://github.com/GRIFORTIS/durashare)
+  - Standing review guide: [docs/review](https://github.com/GRIFORTIS/durashare/blob/main/docs/review.md)
+- **Implementations**:
+  - HTML (single-file, air-gapped): [durashare-html](https://github.com/GRIFORTIS/durashare-html)
+  - JavaScript/TypeScript: [durashare-js](https://github.com/GRIFORTIS/durashare-js)
+  - Python: [durashare-py](https://github.com/GRIFORTIS/durashare-py)
 
 ## People
 
-**Renato Schiavinato Lopez** — Founder & Protocol Author  
-Creator of DuraShare. Focus: human-executable cryptography for self-custody and long-horizon recovery.  
-[LinkedIn](https://www.linkedin.com/in/renato-agile-coach/) · [GitHub](https://github.com/renatoslopes)
+### Renato Schiavinato Lopez — Founder & Protocol Author
+- Creator of DuraShare.
+- [LinkedIn](https://www.linkedin.com/in/renato-agile-coach/) · [GitHub](https://github.com/renatoslopes)
 
-**Jeroen van de Graaf** — Chief Scientist; Advisory Board  
-Professor, DCC–UFMG. Cryptographer (ZK, MPC, privacy, applied protocols); PhD, Université de Montréal (1997).  
-[DCC/UFMG](https://dcc.ufmg.br/professor/jeroen-van-de-graaf/) · [DBLP](https://dblp.org/pid/27/6925.html) · [Lattes](http://lattes.cnpq.br/0069989873499216) · [Google Scholar](https://scholar.google.com.br/citations?user=-w8olWwAAAAJ)
+### Jeroen van de Graaf — Chief Scientist; Advisory Board
+- Professor, DCC–UFMG. Cryptographer (ZK, MPC, privacy, applied protocols); PhD, Université de Montréal (1997).
+- [DCC/UFMG](https://dcc.ufmg.br/professor/jeroen-van-de-graaf/) · [DBLP](https://dblp.org/pid/27/6925.html) · [Lattes](http://lattes.cnpq.br/0069989873499216) · [Google Scholar](https://scholar.google.com.br/citations?user=-w8olWwAAAAJ)
 
 ## Community and contact
 - **Discussions (canonical repo)**: [durashare/discussions](https://github.com/GRIFORTIS/durashare/discussions)
