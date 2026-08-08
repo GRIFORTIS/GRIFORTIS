@@ -24,8 +24,8 @@ Creator of DuraShare. Focus: human-executable cryptography for self-custody and 
 [LinkedIn](https://www.linkedin.com/in/renato-agile-coach/) · [GitHub](https://github.com/renatoslopes)
 
 **Jeroen van de Graaf** — Chief Scientist; Advisory Board  
-Professor, DCC–UFMG. Cryptographer (ZK, MPC, privacy, applied protocols); MSc Mathematics (Amsterdam), PhD (Université de Montréal).  
-[Google Scholar](https://scholar.google.com/citations?user=-w8olWwAAAAJ) · [UFMG / T-REX](https://trex.dcc.ufmg.br/en/author/jeroen-van-de-graaf/)
+Professor, DCC–UFMG. Cryptographer (ZK, MPC, privacy, applied protocols); PhD, Université de Montréal (1997).  
+[DCC/UFMG](https://dcc.ufmg.br/professor/jeroen-van-de-graaf/) · [DBLP](https://dblp.org/pid/27/6925.html) · [Lattes](http://lattes.cnpq.br/0069989873499216) · [Google Scholar](https://scholar.google.com.br/citations?user=-w8olWwAAAAJ)
 
 ## Disclaimer
 
