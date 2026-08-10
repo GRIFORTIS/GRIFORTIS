@@ -10,7 +10,9 @@ Open-source research and reference tools for long-horizon, human-verifiable cryp
 
 DuraShare uses Shamir secret sharing to split a **standard BIP39** recovery phrase into **k-of-n** durable, human-readable shares in an offline, software-assisted experience, **while keeping all the math executable manually on paper**. It also allows **individual geographically distributed shares to be verified** before recovery, without gathering a threshold or revealing the secret.
 
-DuraShare **modifies existing, well-established cryptographic techniques** so threshold backup and recovery remain human-friendly — including fully manual execution when needed. Reference implementations are thoroughly tested, published in good faith **as is**, and have **not** been independently audited.
+DuraShare **modifies existing, well-established cryptographic techniques** for human-friendly threshold backup. Reference implementations are thoroughly tested, published in good faith **as is**, and have **not** been independently audited. See [Disclaimer](#disclaimer).
+
+## Links
 
 - **Canonical specification**: [durashare](https://github.com/GRIFORTIS/durashare)
   - Standing review guide: [docs/review](https://github.com/GRIFORTIS/durashare/blob/main/docs/review.md)
