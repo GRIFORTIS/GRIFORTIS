@@ -1,6 +1,6 @@
 # GRIFORTIS
 
-Open-source research and reference tools for long-horizon, human-verifiable cryptocurrency backup and recovery.
+Open-source research and reference tools for long-horizon, human-verifiable cryptocurrency self-custody: backup, recovery and setup design.
 
 [![Security: Unaudited](https://img.shields.io/badge/Security-Unaudited-orange)](https://github.com/GRIFORTIS/.github/blob/main/SECURITY.md)
 
@@ -22,6 +22,10 @@ Key features:
 
 DuraShare **modifies existing, well-established cryptographic techniques** for human-friendly threshold backup. Reference implementations are thoroughly tested, published in good faith **as is**, and have **not** been independently audited. See [Disclaimer](#disclaimer).
 
+## Serecolipringo
+
+Serecolipringo is a self-custody design framework. Bitcoin self-custody is not one problem but seven that compete: Security, Resilience, Coercion, Liquidity, Privacy, Inheritance and Governance. Serecolipringo turns plain facts about a setup into seven scores for each pile of funds, each read against a floor set by what that pile is for, without ever asking for a secret. It is a draft: its questions, scores and floors have **not** been independently reviewed, and it is not financial, legal or tax advice.
+
 ## Links
 
 - **Canonical specification**: [durashare](https://github.com/GRIFORTIS/durashare)
@@ -30,6 +34,7 @@ DuraShare **modifies existing, well-established cryptographic techniques** for h
   - HTML (single-file, air-gapped): [durashare-html](https://github.com/GRIFORTIS/durashare-html)
   - JavaScript/TypeScript: [durashare-js](https://github.com/GRIFORTIS/durashare-js)
   - Python: [durashare-py](https://github.com/GRIFORTIS/durashare-py)
+- **Serecolipringo** (specification and single-file, air-gapped tool): [serecolipringo](https://github.com/GRIFORTIS/serecolipringo)
 
 ## Community and contact
 - **Discussions (canonical repo)**: [durashare/discussions](https://github.com/GRIFORTIS/durashare/discussions)
@@ -38,7 +43,7 @@ DuraShare **modifies existing, well-established cryptographic techniques** for h
 ## People
 
 ### Renato Schiavinato Lopez — Founder & Protocol Author
-- Creator of DuraShare.
+- Creator of DuraShare and Serecolipringo.
 - [LinkedIn](https://www.linkedin.com/in/renato-agile-coach/) · [GitHub](https://github.com/renatoslopes)
 
 ### Jeroen van de Graaf — Chief Scientist; Advisory Board
